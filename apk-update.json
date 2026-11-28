@@ -1,10 +1,10 @@
 {
   "appName": "Career Hub",
-  "versionName": "0.0.0",
-  "versionCode": 0,
-  "buildNumber": 0,
-  "releaseTime": "",
-  "downloadUrl": "https://github.com/digitalappcreator709-ship-it/career-hub-apk-downloads/releases/latest",
-  "releaseNotes": "Initial update manifest. APK release pending.",
+  "versionName": "2.0.218",
+  "versionCode": 218,
+  "buildNumber": 218,
+  "releaseTime": "2026-11-28T06:35:52Z",
+  "downloadUrl": "https://github.com/digitalappcreator709-ship-it/career-hub-apk-downloads/releases/download/career-hub-build-218/app-debug.apk",
+  "releaseNotes": "Career Hub automatic release",
   "minimumVersionCode": 0
-}
+}\n
